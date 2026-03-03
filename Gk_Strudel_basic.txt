@@ -1,0 +1,26 @@
+//new song 01
+$: s("[bd <hh oh>]*2").bank("tr909").dec(.4)
+$: s("hh!12","bb!4")
+$: s("bd").struct("1 0 1 1 0 1")
+//$: sound("yamaharx21_hh!3")
+//$: s("bd").struct("4 7 4").dec(10)
+//$: s("sd bd sd")
+//$: s("sd hh bd sd hh bd ")
+//$: s()
+//$: sound("[bd hh ] * 5") #same
+//$: sound("bd hh ").fast(5)
+//$: sound("bd hh ").slow(5)#same
+//$: sound("hh 00 hh")
+//$: sound("bd sn").gain(0.5)
+//$: sound("sawtooth").note("[c d e f] * 4")
+//$: sound("square").struct("1 0 [1 1] 0 1")
+//$: sound("bd sn hh").sometimes(x => x.fast(2))
+//$: sound("yamaharx21_hh!3")
+//new song 02
+//$: sound("gm_pad_halo!2").slow(2).gain(10)
+//$: sound("gm_epiano2!2").fast(2).gain(3)
+//$: sound("gm_french_horn!4").slow(4).gain(5)
+//new song 03
+//$: sound("bd!3").gain(1)
+//$: sound("gm_shamisen!10").fast(.3)
+
